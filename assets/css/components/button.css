@@ -1,0 +1,9 @@
+.btn {
+    padding: 15px 39.67px;
+    background: var(--color-white);
+    border-radius: 100px;
+    color: var(--color-red-500);
+    font-size: 1rem;
+    line-height: 18px;
+    font-weight: 700;
+}

@@ -1,0 +1,83 @@
+footer {
+    position: relative;
+    margin-top: 100px;
+    padding-block: 73.28px;
+    border-radius: 0 100px 0 0;
+    background: var(--color-gray-950);
+
+    .container_footer {
+        position: relative;
+        text-align: center;
+        /* flex */
+        display: flex;
+        gap: 72px;
+        align-items: center;
+        flex-direction: column;
+
+        .info_footer {
+            position: relative;
+            width: 100%;
+            /* flex */
+            display: flex;
+            gap: 48px;
+            flex-direction: column;
+
+            .list_footer {
+                position: relative;
+                width: 100%;
+                /* flex */
+                display: flex;
+                gap: 32px;
+                flex-direction: column;
+
+                .title_list {
+                    color: var(--color-white);
+                    font-size: 1rem;
+                    font-family: var(--font-secondary);
+                }
+
+                ul {
+                    .item_footer {
+                        position: relative;
+                        font-size: 1rem;
+                        line-height: 200%;
+                        color: rgb(255, 255, 255, .7);
+                        border-bottom: 1px solid transparent;
+                        font-family: var(--font-secondary);
+
+                        &:hover {
+                            cursor: pointer;
+                            color: var(--color-white);
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+}
+
+@media (width >=48rem) {
+    footer {
+        padding-block: 60px;
+
+        .container_footer {
+            .info_footer {
+                flex-direction: row;
+            }
+        }
+    }
+}
+
+@media (width >=64rem) {
+    footer {
+        margin-top: clamp(9.375rem, -13.7019rem + 36.0577vw, 18.75rem);
+
+        .container_footer {
+            text-align: left;
+            align-items: flex-start;
+            flex-direction: row;
+            justify-content: space-between;
+        }
+    }
+}

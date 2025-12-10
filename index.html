@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <title>Frontend Mentor | [Blogr]</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="container_header wrapper">
+      <div class="content_header">
+        <div class="logo_dropmenu">
+          <img src="./assets/images/logo.svg" alt="logo" width="80.82" height="32">
+          <nav class="dropmenu">
+            <ul>
+              <li class="dropmenu_list_product dropmenu_list">
+                <h2 class="title_dropmnu">Product
+                  <span class="arrow"><img src="./assets/images/icon-arrow-light.svg" alt="icon-arrow-light"></span>
+                </h2>
+                <ul id="dropmenu_product">
+                  <li><a href="#">Overview</a></li>
+                  <li><a href="#">Pricing</a></li>
+                  <li><a href="#">Marketplace</a></li>
+                  <li><a href="#">Features</a></li>
+                  <li><a href="#">Integrations</a></li>
+                </ul>
+              </li>
+              <li class="dropmenu_list_company dropmenu_list">
+                <h2 class="title_dropmnu">Company
+                  <span class="arrow"><img src="./assets/images/icon-arrow-light.svg" alt="icon-arrow-light"></span>
+                </h2>
+                <ul id="dropmenu_company">
+                  <li><a href="#">About</a></li>
+                  <li><a href="#">Team</a></li>
+                  <li><a href="#">Blog</a></li>
+                  <li><a href="#">Careers</a></li>
+                </ul>
+              </li>
+              <li class="dropmenu_list_connect dropmenu_list">
+                <h2 class="title_dropmnu">Connect
+                  <span class="arrow"><img src="./assets/images/icon-arrow-light.svg" alt="icon-arrow-light"></span>
+                </h2>
+                <ul id="dropmenu_connect">
+                  <li><a href="#">Contact</a></li>
+                  <li><a href="#">Newsletter</a></li>
+                  <li><a href="#">LinkedIn</a></li>
+                </ul>
+              </li>
+            </ul>
+          </nav>
+        </div>
+        <div class="buttons_login">
+          <button class="btn_login">Login</button>
+          <button class="btn btn_sing_up">Sign Up</button>
+        </div>
+        <button class="btn_modal">
+          <img src="./assets/images/icon-hamburger.svg" alt="icon-hamburger" width="32" height="18">
+        </button>
+      </div>
+      <div class="hero">
+        <div class="content_hero">
+          <div class="info_hero">
+            <h1 class="title_hero">A modern publishing platform</h1>
+            <p class="description_hero">Grow your audience and build your online brand</p>
+          </div>
+          <div class="buttons_hero">
+            <button class="btn btn_free">Start for Free</button>
+            <button class="btn btn_more">Learn More</button>
+          </div>
+        </div>
+      </div>
+      <div class="modal">
+        <div class="info_modal">
+          <div class="list_modal">
+            <h2 class="title_list btn_producto_modal">Product <span><img src="./assets/images/icon-arrow-dark.svg"
+                  alt="icon-arrow-dark"></span>
+            </h2>
+            <ul id="dropmenu_product_modal">
+              <li class="item_modal">Overview</li>
+              <li class="item_modal">Pricing</li>
+              <li class="item_modal">Marketplace</li>
+              <li class="item_modal">Features</li>
+              <li class="item_modal">Integrations</li>
+            </ul>
+          </div>
+          <div class="list_modal">
+            <h2 class="title_list btn_company_modal">Company
+              <span><img src="./assets/images/icon-arrow-dark.svg" alt="icon-arrow-dark"></span>
+            </h2>
+            <ul id="dropmenu_company_modal">
+              <li class="item_modal">About</li>
+              <li class="item_modal">Team</li>
+              <li class="item_modal">Blog</li>
+              <li class="item_modal">Careers</li>
+            </ul>
+          </div>
+
+          <div class="list_modal">
+            <h2 class="title_list btn_connect_modal">Connect <span><img src="./assets/images/icon-arrow-dark.svg"
+                  alt="icon-arrow-dark"></span></h2>
+            <ul id="dropmenu_connect_modal">
+              <li class="item_modal">Contact</li>
+              <li class="item_modal">Newsletter</li>
+              <li class="item_modal">LinkedIn</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container_main wrapper">
+      <section class="design">
+        <h1 class="title title_design">Designed for the future</h1>
+        <div class="content_design">
+          <picture>
+            <source media="(min-width: 64rem)" srcset="./assets/images/illustration-editor-desktop.svg">
+            <img src="./assets/images/illustration-editor-mobile.svg" alt="illustration-editor-desktop">
+          </picture>
+          <div class="info_design">
+            <div class="info_introduction">
+              <h2 class="title">Introducing an extensible editor</h2>
+              <p class="description"> Blogr features an exceedingly intuitive interface which lets you focus on one
+                thing:
+                creating content.
+                The editor supports management of multiple blogs and allows easy manipulation of embeds such as images,
+                videos, and Markdown. Extensibility with plugins and themes provide easy ways to add functionality or
+                change the looks of a blog.
+              </p>
+            </div>
+            <div class="info_management">
+              <h2 class="title">Robust content management</h2>
+              <p class="description"> Flexible content management enables users to easily move through posts. Increase
+                the
+                usability of your blog
+                by adding customized categories, sections, format, or flow. With this functionality, you’re in full
+                control.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="art">
+        <div class="art_bg"></div>
+        <div class="container_art">
+          <img src="./assets/images/illustration-phones.svg" alt=" illustration-phones">
+          <div class="info_art">
+            <h1 class="title">State of the Art Infrastructure</h1>
+            <p class="description">With reliability and speed in mind, worldwide data centers provide the backbone for
+              ultra-fast connectivity. This ensures your site will load instantly, no matter where your readers are,
+              keeping
+              your site competitive.</p>
+          </div>
+        </div>
+      </section>
+      <div class="services">
+        <picture>
+          <source media="(min-width: 64rem)" srcset="./assets/images/illustration-laptop-desktop.svg">
+          <img src="./assets/images/illustration-laptop-mobile.svg" alt="illustration-laptop-mobile">
+        </picture>
+        <div class="info_services">
+          <div class="services_1">
+            <h1 class="title title_services">Free, open, simple</h1>
+            <p class="description description_services">Blogr is a free and open source application backed by a large
+              community of helpful developers. It supports features such as code syntax highlighting, RSS feeds, social
+              media integration, third-party commenting tools, and works seamlessly with Google Analytics. The
+              architecture
+              is clean and is relatively easy to learn.</p>
+          </div>
+          <div class="services_2">
+            <h1 class="title title_services">Powerful tooling</h1>
+            <p class="description description_services">Batteries included. We built a simple and straightforward CLI
+              tool
+              that makes customization and deployment a breeze, but capable of producing even the most complicated
+              sites.</p>
+          </div>
+        </div>
+      </div>
+  </main>
+
+  <footer>
+    <div class="container_footer wrapper">
+      <img src="./assets/images/logo.svg" alt="logo" width="100" height="40">
+      <div class="info_footer">
+        <div class="list_footer">
+          <h2 class="title_list">Product</h2>
+          <ul>
+            <li class="item_footer">Overview</li>
+            <li class="item_footer">Pricing</li>
+            <li class="item_footer">Marketplace</li>
+            <li class="item_footer">Features</li>
+            <li class="item_footer">Integrations</li>
+          </ul>
+        </div>
+        <div class="list_footer">
+          <h2 class="title_list">Company</h2>
+          <ul>
+            <li class="item_footer">About</li>
+            <li class="item_footer">Team</li>
+            <li class="item_footer">Blog</li>
+            <li class="item_footer">Careers</li>
+          </ul>
+        </div>
+        <div class="list_footer">
+          <h2 class="title_list">Connect</h2>
+          <ul>
+            <li class="item_footer">Contact</li>
+            <li class="item_footer">Newsletter</li>
+            <li class="item_footer">LinkedIn</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 
+  Product
+
+  Overview
+  Pricing
+  Marketplace
+  Features
+  Integrations
+
+  Company
+
+  About
+  Team
+  Blog
+  Careers
+
+  Connect
+
+  Contact
+  Newsletter
+  LinkedIn -->
+
+  <script src="./assets/js/index.js"></script>
+</body>
+
+</html>

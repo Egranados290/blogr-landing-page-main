@@ -1,0 +1,65 @@
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin: 0;
+    padding: 0;
+}
+
+
+a {
+    text-decoration: none;
+}
+
+ul,
+li {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    outline: none;
+    background: none;
+    font-family: var(--font-secondary);
+}
+
+/* Clases generales */
+.wrapper {
+    max-width: var(--wrapper);
+    margin: 0 auto;
+}
+
+.active_dropmenu {
+    display: inline-flex !important;
+}
+
+.move_arrow {
+    transition: all .1s ease;
+    transform: rotate(180deg);
+}
+
+.active_dropmenu_modal {
+    display: flex !important;
+}
+
+.active_modal {
+    display: block !important;
+}

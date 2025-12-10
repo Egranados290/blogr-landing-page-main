@@ -1,0 +1,30 @@
+:root {
+    --color-white: #FFFFFF;
+    --color-black: #000000;
+    --color-gray-950: #24242C;
+    --color-gray-600: #4C5862;
+    --color-gray-550: #878D92;
+    --color-gray-100: #E7E7E7;
+    --color-purple-950: #2D2E40;
+    --color-purple-900: #3E4062;
+    --color-purple-800: #52526F;
+    --color-red-500: #FF505C;
+    --color-red-400: #FF7B86;
+    --color-red-50: #F9F6F6;
+    --color-blue-900: #1F3E5A;
+    --gradient-1: linear-gradient(180deg, rgba(45, 46, 64, 1) 0%, rgba(63, 65, 100, 1) 100%);
+    --gradient-2: linear-gradient(170deg, rgba(255, 143, 113, 1) 0%, rgba(255, 62, 85, 1) 100%);
+
+    /* Fuentes */
+    --font-primary: "Overpass", sans-serif;
+    --font-secondary: "Ubuntu", sans-serif;
+    --font-h-hero: clamp(2.5rem, 1.0687rem + 6.1069vw, 4rem);
+
+    /* Tamaños de contenedores */
+    --wrapper: clamp(21.75rem, 4.9366rem + 71.7371vw, 69.5rem);
+    --width-hero-h: clamp(21.75rem, 9.162rem + 53.7089vw, 57.5rem);
+
+    /* Movemiento de elementos */
+    --right-img-design: clamp(21.875rem, 15.7212rem + 9.6154vw, 24.375rem);
+    --right-img-design-1440: clamp(24.375rem, -20.625rem + 50vw, 39.375rem);
+}

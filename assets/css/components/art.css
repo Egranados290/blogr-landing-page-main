@@ -1,0 +1,98 @@
+.art {
+    position: relative;
+
+    &:before {
+        position: absolute;
+        content: '';
+        z-index: -1;
+        bottom: -103px;
+        left: 50%;
+        width: 100vw;
+        height: clamp(29rem, calc(778.64px + -40.97vw), 39rem);
+        background: var(--gradient-1);
+        transform: translateX(-50%);
+        border-radius: 0 100px 0 100px;
+    }
+
+    .container_art {
+        position: relative;
+        /* flex */
+        display: flex;
+        gap: 48px;
+        align-items: center;
+        flex-direction: column;
+
+        .info_art {
+            position: relative;
+            text-align: center;
+            /* flex */
+            display: flex;
+            gap: 32px;
+            flex-direction: column;
+
+            .title {
+                font-size: 2.5rem;
+                font-weight: 600;
+                line-height: 125%;
+                letter-spacing: -1.2px;
+                color: var(--color-white);
+                font-family: var(--font-primary);
+            }
+
+            .description {
+                font-size: 1rem;
+                line-height: 175%;
+                font-weight: 300;
+                letter-spacing: 0.6px;
+                padding-inline: 10px;
+                color: var(--color-white);
+                font-family: var(--font-primary);
+            }
+        }
+    }
+}
+
+@media (width >=48rem) {
+    .art {
+        &::before {
+            height: clamp(400px, calc(656px - 25vw), 464px);
+        }
+
+        .container_art {
+            gap: 52px;
+
+            .info_art {
+                gap: 16px;
+            }
+        }
+    }
+}
+
+@media (width >=64rem) {
+    .art {
+        position: relative;
+
+        &::before {
+            top: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .container_art {
+            flex-direction: row;
+            justify-content: space-between;
+
+            img {
+                width: 50%;
+            }
+
+            .info_art {
+                width: 50%;
+                text-align: left;
+
+                .description {
+                    padding-inline: 0;
+                }
+            }
+        }
+    }
+}
